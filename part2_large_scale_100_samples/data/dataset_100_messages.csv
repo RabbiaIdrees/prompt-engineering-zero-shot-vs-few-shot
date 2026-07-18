@@ -1,0 +1,101 @@
+ID,Message,Correct_Label,ChatGPT_ZeroShot,ChatGPT_FewShot,Claude_ZeroShot,Claude_FewShot,Gemini_ZeroShot,Gemini_FewShot
+1,My order arrived two weeks late and the box was crushed.,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint
+2,"I've been charged twice for the same order, please refund me.",Complaint,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint
+3,"This is the third time my package has been delayed, very frustrating.",Complaint,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint
+4,The product stopped working after just two days of use.,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint
+5,I never received a confirmation email after placing my order.,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint
+6,Your app keeps crashing every time I try to check out.,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint
+7,I ordered a medium and received a small instead.,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint
+8,The customer service rep hung up on me before resolving my issue.,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint
+9,"This is unacceptable, I've been on hold for over an hour.",Complaint,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint
+10,The item I received is completely different from what was pictured online.,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint
+11,My refund still hasn't been processed after 10 business days.,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint
+12,The packaging was damaged and the product inside was broken.,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint
+13,I was billed for a subscription I cancelled months ago.,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint
+14,"The delivery driver left my package in the rain, it's ruined.",Complaint,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint
+15,Nobody has responded to my last three emails about this issue.,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint
+16,The size chart on your website is completely inaccurate.,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint
+17,I am extremely disappointed with the quality of this purchase.,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint
+18,Your website crashed right when I was about to complete payment.,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint
+19,"This product does not match the description at all, I want a refund.",Complaint,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint
+20,I've called customer support four times and still no resolution.,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint
+21,The tracking number you gave me doesn't work.,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint
+22,I was overcharged for shipping and no one will explain why.,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint
+23,This is the worst online shopping experience I've ever had.,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint
+24,The replacement item arrived defective as well.,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint
+25,I'm still waiting for someone to acknowledge my complaint from last week.,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint
+26,Does this jacket come in size XL?,Question,Question,Question,Question,Question,Question,Question
+27,How long does standard shipping usually take?,Question,Question,Question,Question,Question,Question,Question
+28,Can I change my delivery address after placing the order?,Question,Question,Question,Question,Question,Question,Question
+29,What is your return policy for opened items?,Question,Question,Question,Question,Question,Question,Question
+30,Do you ship internationally?,Question,Question,Question,Question,Question,Question,Question
+31,Is there a warranty on this product?,Question,Question,Question,Question,Question,Question,Question
+32,Can I use two discount codes on one order?,Question,Question,Question,Question,Question,Question,Question
+33,What payment methods do you accept?,Question,Question,Question,Question,Question,Question,Question
+34,How do I track my order once it ships?,Question,Question,Question,Question,Question,Question,Question
+35,Is this product available in other colors?,Question,Question,Question,Question,Question,Question,Question
+36,Can I cancel my order before it ships?,Question,Question,Question,Question,Question,Question,Question
+37,Do you offer gift wrapping for orders?,Question,Question,Question,Question,Question,Question,Question
+38,What's the difference between the standard and premium plan?,Question,Question,Question,Question,Question,Question,Question
+39,Will this charger work with international outlets?,Question,Question,Question,Question,Question,Question,Question
+40,How do I reset my account password?,Question,Question,Question,Question,Question,Question,Question
+41,Can I pick up my order in-store instead of shipping?,Question,Question,Question,Question,Question,Question,Question
+42,Is expedited shipping available for this item?,Question,Question,Question,Question,Question,Question,Question
+43,Do you have a size guide for this brand?,Question,Question,Question,Question,Question,Question,Question
+44,What happens if I miss the delivery window?,Question,Question,Question,Question,Question,Question,Question
+45,Can I return a gift without the original receipt?,Question,Question,Question,Question,Question,Question,Question
+46,How many items are currently in stock?,Question,Question,Question,Question,Question,Question,Question
+47,Is your customer service available on weekends?,Question,Question,Question,Question,Question,Question,Question
+48,Can I upgrade my shipping after the order is placed?,Question,Question,Question,Question,Question,Question,Question
+49,Do you offer student discounts?,Question,Question,Question,Question,Question,Question,Question
+50,What's the estimated delivery date for this item?,Question,Question,Question,Question,Question,Question,Question
+51,"Just wanted to say your support team fixed my issue in 5 minutes, amazing!",Praise,Praise,Praise,Praise,Praise,Praise,Praise
+52,"The quality of this product exceeded my expectations, will buy again.",Praise,Praise,Praise,Praise,Praise,Praise,Praise
+53,Your customer service rep Sarah was incredibly helpful and patient.,Praise,Praise,Praise,Praise,Praise,Praise,Praise
+54,I'm so impressed with how fast my order arrived!,Praise,Praise,Praise,Praise,Praise,Praise,Praise
+55,This is hands down the best purchase I've made this year.,Praise,Praise,Praise,Praise,Praise,Praise,Praise
+56,Thank you for going above and beyond to fix my problem.,Praise,Praise,Praise,Praise,Praise,Praise,Praise
+57,The packaging was beautiful and the product works perfectly.,Praise,Praise,Praise,Praise,Praise,Praise,Praise
+58,"Your return process was so smooth and easy, thank you.",Praise,Praise,Praise,Praise,Praise,Praise,Praise
+59,I love how responsive your team is on live chat.,Praise,Praise,Praise,Praise,Praise,Praise,Praise
+60,This product genuinely changed how I do my morning routine.,Praise,Praise,Praise,Praise,Praise,Praise,Praise
+61,"Excellent craftsmanship, this exceeded what I paid for.",Praise,Praise,Praise,Praise,Praise,Praise,Praise
+62,The support agent stayed on the call until my issue was fully resolved.,Praise,Praise,Praise,Praise,Praise,Praise,Praise
+63,I've recommended your store to all my friends already.,Praise,Praise,Praise,Praise,Praise,Praise,Praise
+64,"Five stars, everything about this experience was seamless.",Praise,Praise,Praise,Praise,Praise,Praise,Praise
+65,Your team handled my complicated order change flawlessly.,Praise,Praise,Praise,Praise,Praise,Praise,Praise
+66,I appreciate the quick follow-up email confirming my refund.,Praise,Praise,Praise,Praise,Praise,Praise,Praise
+67,"This is exactly what I needed, fits perfectly and looks great.",Praise,Praise,Praise,Praise,Praise,Praise,Praise
+68,"Kudos to your warehouse team, my order was perfectly packed.",Praise,Praise,Praise,Praise,Praise,Praise,Praise
+69,I'm a repeat customer because your quality is always consistent.,Praise,Praise,Praise,Praise,Praise,Praise,Praise
+70,The live chat agent solved my issue faster than I expected.,Praise,Praise,Praise,Praise,Praise,Praise,Praise
+71,Loved the personal touch of the handwritten thank-you note.,Praise,Praise,Praise,Praise,Praise,Praise,Praise
+72,"Your app update made checkout so much faster, great job.",Praise,Praise,Praise,Praise,Praise,Praise,Praise
+73,I was skeptical but this product genuinely works as advertised.,Praise,Praise,Praise,Praise,Praise,Praise,Praise
+74,Customer support went out of their way to expedite my shipment.,Praise,Praise,Praise,Praise,Praise,Praise,Praise
+75,"Really happy with my purchase, will definitely shop here again.",Praise,Praise,Praise,Praise,Praise,Praise,Praise
+76,I love the product but I'm annoyed the delivery took so long.,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint
+77,"Wow, only took three weeks for a two-day shipping order, real quick.",Complaint,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint
+78,"I want to cancel my complaint, your rep already fixed it, she's amazing.",Praise,Praise,Praise,Praise,Praise,Praise,Praise
+79,"Great, another package left at the wrong door. Real professional.",Complaint,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint
+80,Do you actually read these support tickets or just ignore them?,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint
+81,"Not bad, but I expected more for the price I paid.",Complaint,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint
+82,Can someone explain why my order keeps getting cancelled automatically?,Complaint,Question,Question,Complaint,Question,Question,Question
+83,"Is it normal for refunds to take this long, or is something wrong?",Complaint,Question,Question,Complaint,Question,Question,Question
+84,"Thanks for nothing, still no update on my missing package.",Complaint,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint
+85,"The product is fine I guess, nothing special though.",Question,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint
+86,So I finally got a reply after two weeks... better late than never I suppose.,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint
+87,Honestly didn't expect much but this actually works really well.,Praise,Praise,Praise,Praise,Praise,Praise,Praise
+88,Can you tell me why the item I received looks nothing like the photos?,Complaint,Question,Question,Complaint,Complaint,Question,Complaint
+89,"Just curious, will the quality control team ever look into this?",Complaint,Question,Question,Complaint,Complaint,Question,Complaint
+90,"I guess I'll just keep waiting, no rush or anything.",Complaint,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint
+91,"Your website says in stock but checkout says otherwise, what's going on?",Complaint,Question,Question,Complaint,Question,Question,Question
+92,This is fine. Everything is fine. Totally fine.,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint
+93,"Appreciate the discount code, though it didn't apply at checkout, any idea why?",Complaint,Question,Question,Complaint,Question,Question,Question
+94,"Not sure if this is a bug or a feature, but my cart keeps emptying itself.",Complaint,Complaint,Complaint,Complaint,Complaint,Question,Complaint
+95,"At least the box wasn't damaged this time, small wins I guess.",Complaint,Complaint,Praise,Complaint,Complaint,Praise,Complaint
+96,Can I get a straight answer on whether this item will restock soon?,Question,Question,Question,Question,Question,Question,Question
+97,"I'm impressed, not gonna lie, I thought this would be a hassle.",Praise,Praise,Praise,Praise,Praise,Praise,Praise
+98,Why does your loyalty program keep resetting my points?,Complaint,Question,Question,Complaint,Question,Question,Question
+99,"Solid product, wish the manual was in more languages though.",Praise,Praise,Praise,Praise,Praise,Praise,Praise
+100,Would it kill you to send a shipping update once in a while?,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint,Complaint

@@ -1,0 +1,12 @@
+Classify each of the following customer support messages as one of: Complaint, Question, or Praise. Just give the message number and the label.
+
+1. "My order arrived two weeks late and the box was crushed."
+2. "Does this jacket come in size XL?"
+3. "Just wanted to say your support team fixed my issue in 5 minutes — amazing!"
+4. "I've been charged twice for the same order, please refund me."
+5. "How long does standard shipping usually take?"
+6. "The quality of this product exceeded my expectations, will buy again."
+7. "Can I change my delivery address after placing the order?"
+8. "This is the third time my package has been delayed, very frustrating."
+9. "Your customer service rep Sarah was incredibly helpful and patient."
+10. "I love the product but I'm annoyed the delivery took so long."
